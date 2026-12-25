@@ -1,13 +1,21 @@
-# royaume-wiki
+# Royaume Wiki
 
-Design notes and references for Royaume, a medieval town management simulation game.
+Player-facing guide for Royaume, a medieval town management simulation game.
+
+Design notes and developer docs live in [royaume-hub](https://github.com/JoaquinLuisGuevarra96/royaume-hub) under `docs/`. This wiki holds player-facing notes only.
 
 ## Repositories
 
 - [royaume-game](https://github.com/JoaquinLuisGuevarra96/royaume-game): Godot 4.8 game, tests, assets.
 - [royaume-hub](https://github.com/JoaquinLuisGuevarra96/royaume-hub): docs, research, backlog and session state.
-- `royaume-wiki` (this repo): design notes and references.
 
-## Status
+## Pages
 
-No wiki notes yet. Current design docs live in `royaume-hub` under `docs/` (`REQUIREMENTS.md`, `SYSTEMS.md`, `ROADMAP.md`).
+- [Getting Started](getting-started.md)
+- [Controls](controls.md)
+- [Buildings](buildings.md)
+- [Economy and Trade](economy-and-trade.md)
+
+## License
+
+Content is licensed under CC BY-NC-SA 4.0. Code samples follow the game license (PolyForm Noncommercial 1.0.0).
